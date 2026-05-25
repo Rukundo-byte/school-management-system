@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "EduNova",
+    "tagline": "Système de Gestion Scolaire"
+  },
+  "nav": {
+    "dashboard": "Tableau de Bord",
+    "students": "Élèves",
+    "teachers": "Enseignants",
+    "parents": "Parents",
+    "classes": "Classes",
+    "subjects": "Matières",
+    "attendance": "Présences",
+    "exams": "Examens",
+    "grades": "Notes",
+    "fees": "Frais",
+    "payments": "Paiements",
+    "reports": "Rapports",
+    "timetable": "Emploi du Temps",
+    "assignments": "Devoirs",
+    "library": "Bibliothèque",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "settings": "Paramètres",
+    "profile": "Profil"
+  },
+  "common": {
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "add": "Ajouter",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "loading": "Chargement...",
+    "noData": "Aucune donnée disponible",
+    "viewAll": "Voir Tout",
+    "export": "Exporter",
+    "print": "Imprimer",
+    "actions": "Actions",
+    "status": "Statut",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "all": "Tous",
+    "total": "Total"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion",
+    "email": "Adresse Email",
+    "password": "Mot de Passe",
+    "confirmPassword": "Confirmer le Mot de Passe",
+    "forgotPassword": "Mot de Passe Oublié?",
+    "resetPassword": "Réinitialiser le Mot de Passe",
+    "noAccount": "Pas de compte?",
+    "haveAccount": "Déjà un compte?",
+    "welcomeBack": "Bon Retour",
+    "signInPrompt": "Connectez-vous à votre compte pour continuer"
+  }
+}

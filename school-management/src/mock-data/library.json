@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "isbn": "978-0-06-112008-4",
+    "publisher": "HarperCollins",
+    "year": 1960,
+    "category": "Fiction",
+    "copies": 5,
+    "availableCopies": 3,
+    "shelf": "FIC-001",
+    "status": "available",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Introduction to Calculus",
+    "author": "Richard Courant",
+    "isbn": "978-0-471-43446-4",
+    "publisher": "Wiley",
+    "year": 2005,
+    "category": "Mathematics",
+    "copies": 3,
+    "availableCopies": 1,
+    "shelf": "MATH-005",
+    "status": "available",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "isbn": "978-0-7432-7356-5",
+    "publisher": "Scribner",
+    "year": 1925,
+    "category": "Fiction",
+    "copies": 4,
+    "availableCopies": 4,
+    "shelf": "FIC-002",
+    "status": "available",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "isbn": "978-0-553-38016-3",
+    "publisher": "Bantam",
+    "year": 1988,
+    "category": "Science",
+    "copies": 2,
+    "availableCopies": 0,
+    "shelf": "SCI-010",
+    "status": "borrowed",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  }
+]

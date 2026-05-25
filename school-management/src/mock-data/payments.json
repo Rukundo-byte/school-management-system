@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "studentId": 1,
+    "feeId": 1,
+    "amount": 5000.00,
+    "paidAmount": 5000.00,
+    "balance": 0,
+    "status": "paid",
+    "paymentMethod": "bank_transfer",
+    "transactionId": "TXN001",
+    "paidDate": "2025-02-20",
+    "remarks": "Full payment",
+    "createdAt": "2025-02-20T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "studentId": 2,
+    "feeId": 1,
+    "amount": 5000.00,
+    "paidAmount": 2500.00,
+    "balance": 2500.00,
+    "status": "partial",
+    "paymentMethod": "cash",
+    "transactionId": "TXN002",
+    "paidDate": "2025-02-25",
+    "remarks": "Partial payment",
+    "createdAt": "2025-02-25T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "studentId": 3,
+    "feeId": 3,
+    "amount": 500.00,
+    "paidAmount": 0,
+    "balance": 500.00,
+    "status": "pending",
+    "paymentMethod": null,
+    "transactionId": null,
+    "paidDate": null,
+    "remarks": "Not yet paid",
+    "createdAt": "2025-03-01T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "studentId": 1,
+    "feeId": 2,
+    "amount": 5000.00,
+    "paidAmount": 5000.00,
+    "balance": 0,
+    "status": "paid",
+    "paymentMethod": "credit_card",
+    "transactionId": "TXN004",
+    "paidDate": "2025-05-15",
+    "remarks": "Early payment",
+    "createdAt": "2025-05-15T00:00:00.000Z"
+  }
+]

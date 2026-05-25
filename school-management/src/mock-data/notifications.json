@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "type": "attendance",
+    "title": "Attendance Marked",
+    "message": "Attendance for Grade 10A has been marked for today.",
+    "read": false,
+    "timestamp": "2025-04-04T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "type": "payment",
+    "title": "Payment Received",
+    "message": "Alice Johnson has completed tuition fee payment.",
+    "read": false,
+    "timestamp": "2025-04-03T15:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "type": "exam",
+    "title": "Exam Schedule Updated",
+    "message": "Final exam schedule has been published.",
+    "read": true,
+    "timestamp": "2025-04-02T12:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "type": "assignment",
+    "title": "New Assignment Posted",
+    "message": "Algebra Homework 5 has been posted for Grade 10A.",
+    "read": false,
+    "timestamp": "2025-04-01T09:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "type": "general",
+    "title": "Welcome to EduNova",
+    "message": "Welcome to the new school management system.",
+    "read": true,
+    "timestamp": "2025-03-15T00:00:00.000Z"
+  }
+]

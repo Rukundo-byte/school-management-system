@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "classId": 1,
+    "subjectId": 1,
+    "teacherId": 1,
+    "dayOfWeek": "monday",
+    "startTime": "08:00",
+    "endTime": "09:00",
+    "room": "101",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "classId": 1,
+    "subjectId": 3,
+    "teacherId": 2,
+    "dayOfWeek": "monday",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "room": "102",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "classId": 1,
+    "subjectId": 1,
+    "teacherId": 1,
+    "dayOfWeek": "tuesday",
+    "startTime": "08:00",
+    "endTime": "09:00",
+    "room": "101",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "classId": 1,
+    "subjectId": 4,
+    "teacherId": 2,
+    "dayOfWeek": "wednesday",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "room": "103",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "classId": 2,
+    "subjectId": 2,
+    "teacherId": 1,
+    "dayOfWeek": "monday",
+    "startTime": "08:00",
+    "endTime": "09:00",
+    "room": "201",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "classId": 3,
+    "subjectId": 5,
+    "teacherId": 3,
+    "dayOfWeek": "tuesday",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "room": "301",
+    "createdAt": "2025-01-15T00:00:00.000Z"
+  }
+]

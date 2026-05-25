@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "fromUserId": 3,
+    "toUserId": 2,
+    "subject": "Class schedule change",
+    "body": "Hi, I'd like to request a change to the Grade 10A schedule.",
+    "read": true,
+    "timestamp": "2025-04-01T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "fromUserId": 2,
+    "toUserId": 3,
+    "subject": "Re: Class schedule change",
+    "body": "Sure, let's discuss during break time.",
+    "read": true,
+    "timestamp": "2025-04-01T10:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "fromUserId": 1,
+    "toUserId": 2,
+    "subject": "Budget approval",
+    "body": "Please submit the annual budget for the school by Friday.",
+    "read": false,
+    "timestamp": "2025-04-03T08:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "fromUserId": 3,
+    "toUserId": 2,
+    "subject": "Student performance report",
+    "body": "The midterm results are ready for review.",
+    "read": false,
+    "timestamp": "2025-04-04T14:00:00.000Z"
+  }
+]

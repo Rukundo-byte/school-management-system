@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Algebra",
+    "code": "MATH101",
+    "schoolId": 1,
+    "teacherId": 1,
+    "classId": 1,
+    "credits": 4,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Geometry",
+    "code": "MATH102",
+    "schoolId": 1,
+    "teacherId": 1,
+    "classId": 2,
+    "credits": 4,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Physics",
+    "code": "SCI101",
+    "schoolId": 1,
+    "teacherId": 2,
+    "classId": 1,
+    "credits": 4,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Chemistry",
+    "code": "SCI102",
+    "schoolId": 1,
+    "teacherId": 2,
+    "classId": 2,
+    "credits": 4,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "English Literature",
+    "code": "ENG101",
+    "schoolId": 1,
+    "teacherId": 3,
+    "classId": 3,
+    "credits": 3,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "World History",
+    "code": "HIST101",
+    "schoolId": 1,
+    "teacherId": 4,
+    "classId": 3,
+    "credits": 3,
+    "status": "inactive",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  }
+]

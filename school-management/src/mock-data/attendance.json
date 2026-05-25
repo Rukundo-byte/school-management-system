@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "studentId": 1,
+    "classId": 1,
+    "subjectId": 1,
+    "date": "2025-04-01",
+    "status": "present",
+    "remarks": "",
+    "createdAt": "2025-04-01T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "studentId": 2,
+    "classId": 1,
+    "subjectId": 1,
+    "date": "2025-04-01",
+    "status": "present",
+    "remarks": "",
+    "createdAt": "2025-04-01T08:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "studentId": 3,
+    "classId": 2,
+    "subjectId": 3,
+    "date": "2025-04-01",
+    "status": "absent",
+    "remarks": "Sick",
+    "createdAt": "2025-04-01T08:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "studentId": 1,
+    "classId": 1,
+    "subjectId": 1,
+    "date": "2025-04-02",
+    "status": "late",
+    "remarks": "Traffic",
+    "createdAt": "2025-04-02T08:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "studentId": 2,
+    "classId": 1,
+    "subjectId": 1,
+    "date": "2025-04-02",
+    "status": "present",
+    "remarks": "",
+    "createdAt": "2025-04-02T08:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "studentId": 4,
+    "classId": 2,
+    "subjectId": 4,
+    "date": "2025-04-02",
+    "status": "excused",
+    "remarks": "Doctor appointment",
+    "createdAt": "2025-04-02T08:00:00.000Z"
+  }
+]

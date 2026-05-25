@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Grade 10A",
+    "grade": 10,
+    "section": "A",
+    "schoolId": 1,
+    "teacherId": 1,
+    "room": "101",
+    "capacity": 30,
+    "studentCount": 25,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Grade 10B",
+    "grade": 10,
+    "section": "B",
+    "schoolId": 1,
+    "teacherId": 2,
+    "room": "102",
+    "capacity": 30,
+    "studentCount": 28,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Grade 11A",
+    "grade": 11,
+    "section": "A",
+    "schoolId": 1,
+    "teacherId": 3,
+    "room": "201",
+    "capacity": 25,
+    "studentCount": 20,
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  }
+]

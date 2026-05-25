@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "EduNova",
+    "tagline": "School Management System"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "students": "Students",
+    "teachers": "Teachers",
+    "parents": "Parents",
+    "classes": "Classes",
+    "subjects": "Subjects",
+    "attendance": "Attendance",
+    "exams": "Exams",
+    "grades": "Grades",
+    "fees": "Fees",
+    "payments": "Payments",
+    "reports": "Reports",
+    "timetable": "Timetable",
+    "assignments": "Assignments",
+    "library": "Library",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "viewAll": "View All",
+    "export": "Export",
+    "print": "Print",
+    "actions": "Actions",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "all": "All",
+    "total": "Total"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "resetPassword": "Reset Password",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "welcomeBack": "Welcome Back",
+    "signInPrompt": "Sign in to your account to continue"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Tuition Fee - Term 1",
+    "schoolId": 1,
+    "classId": 1,
+    "amount": 5000.00,
+    "dueDate": "2025-03-01",
+    "term": "Term 1",
+    "academicYear": "2025",
+    "type": "tuition",
+    "description": "Tuition fee for Term 1",
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Tuition Fee - Term 2",
+    "schoolId": 1,
+    "classId": 1,
+    "amount": 5000.00,
+    "dueDate": "2025-06-01",
+    "term": "Term 2",
+    "academicYear": "2025",
+    "type": "tuition",
+    "description": "Tuition fee for Term 2",
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Library Fee",
+    "schoolId": 1,
+    "classId": 2,
+    "amount": 500.00,
+    "dueDate": "2025-03-01",
+    "term": "Term 1",
+    "academicYear": "2025",
+    "type": "library",
+    "description": "Annual library fee",
+    "status": "active",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  }
+]

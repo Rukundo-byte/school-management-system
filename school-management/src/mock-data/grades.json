@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "studentId": 1,
+    "subjectId": 1,
+    "examId": 1,
+    "classId": 1,
+    "score": 85,
+    "totalMarks": 100,
+    "grade": "A",
+    "remarks": "Excellent performance",
+    "createdAt": "2025-03-20T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "studentId": 2,
+    "subjectId": 1,
+    "examId": 1,
+    "classId": 1,
+    "score": 72,
+    "totalMarks": 100,
+    "grade": "B",
+    "remarks": "Good work",
+    "createdAt": "2025-03-20T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "studentId": 1,
+    "subjectId": 1,
+    "examId": 3,
+    "classId": 1,
+    "score": 18,
+    "totalMarks": 20,
+    "grade": "A",
+    "remarks": "Perfect quiz score",
+    "createdAt": "2025-02-15T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "studentId": 1,
+    "subjectId": 3,
+    "examId": 4,
+    "classId": 1,
+    "score": 78,
+    "totalMarks": 100,
+    "grade": "B+",
+    "remarks": "Above average",
+    "createdAt": "2025-03-20T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "studentId": 3,
+    "subjectId": 5,
+    "examId": 5,
+    "classId": 3,
+    "score": 0,
+    "totalMarks": 100,
+    "grade": null,
+    "remarks": "Pending",
+    "createdAt": "2025-06-22T00:00:00.000Z"
+  }
+]
